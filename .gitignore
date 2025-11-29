@@ -1,0 +1,8 @@
+# Visual Studio temporary files
+.vs/
+
+# Optional: Other common ignores for Windows/C++ projects
+*.exe
+*.obj
+Debug/
+Release/
